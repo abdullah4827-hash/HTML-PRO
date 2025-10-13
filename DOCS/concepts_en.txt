@@ -1,35 +1,40 @@
-### concepts.txt (English Version)
+concepts.txt 
 
-#### 🔹 Difference between Client-side and Server-side:
-- **Client-side:**  
+Difference between Client-side and Server-side:
+Client-side:
   This is the part that happens in the user's browser, such as displaying the page, colors, buttons, and interactions.  
-  Languages like **HTML, CSS, and JavaScript** work here.  
+  Languages like HTML, CSS, and JavaScript work here.  
   Example: When you click a button that changes the background color without reloading the page, that's client-side.
 
-- **Server-side:**  
+Server-side:  
   This part works on the server before sending the page to the browser.  
   It handles things like databases, login systems, and processing user requests.  
-  Languages like **PHP, Python, and Node.js** are used here.  
+  Languages like PHP, Python, and Node.js are used here.  
   Example: When you log in, the server checks your username and password and then sends the result back to your browser.
 
----
 
-#### 🔹 Role of HTML, CSS, and JS in Web Development:
-- **HTML (HyperText Markup Language):**  
-  Responsible for the **structure** of the page — defines text, headings, images, tables, and sections.
+Role of HTML, CSS, and JS in Web Development:
+HTML (HyperText Markup Language):  
+  Responsible for the structure of the page — defines text, headings, images, tables, and sections.
 
-- **CSS (Cascading Style Sheets):**  
-  Responsible for the **design** — controls colors, fonts, layout, and alignment.
+CSS (Cascading Style Sheets):  
+  Responsible for the design ontrols colors, fonts, layout, and alignment.
 
-- **JavaScript (JS):**  
-  Responsible for **interactivity** — makes the page dynamic and responds to user actions.
+JavaScript (JS): 
+Responsible for interactivity makes the page dynamic and responds to user actions.
 
----
 
-#### 🔹 Folder Structure:
-- **project-portfolio/**
-  The main folder of the project.
-  - **images/** → stores all images used in the website (like profile picture or project images).
-  - **css/** → contains CSS files that control the visual design of the site.
-  - **docs/** → stores documentation files like this one (`concepts.txt`).
-  - **index.html**, **about.html**, **contact.html** → main HTML pages of the website.
+Each folder has a specific purpose:
+
+HTML/  contains all the website pages such as index.html, about.html, and contact.html.
+
+CSS/  stores the design and styling files like style.css to control the layout, colors, and fonts.
+
+img/  includes all the images used in the website, such as profile pictures or background images.
+
+DOCS/  keeps documents and notes like concepts.txt that explain the project ideas.
+
+
+
+
+
